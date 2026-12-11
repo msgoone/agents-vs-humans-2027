@@ -1,0 +1,1 @@
+{"description":"One sentence on who ships better everyday apps by the end of 2027: humans, because taste is 10,000 tiny refusals.","engines":{"node":">=22"},"name":"agents-vs-humans-one-sentence","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
